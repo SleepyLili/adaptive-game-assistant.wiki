@@ -4,7 +4,7 @@ This wiki contains all the longer text files created for either the players of a
 or for the creators of such games.
 
 ## For users:
-- [[Installation guide]]
+- [[Installation]]
 - [[Assistant guide]]
 - [[Troubleshooting]]
 
