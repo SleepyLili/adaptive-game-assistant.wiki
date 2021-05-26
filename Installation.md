@@ -7,7 +7,7 @@ This is the installation guide for testing the adaptive game. It shows how to in
 - 5 GB of RAM
 - 40 GB of free space
 ### Programs:
-- Python (>= 3.5)
+- Python (>= 3.7)
 `python --version`
 - pip for python
 `pip -V`
@@ -60,7 +60,7 @@ If you have a custom Python installation, double check that you have the right v
 Note: Sometimes it is not enough to disable Hyper-V in Settings. If you later get an error with a non-ASCII character use the command `bcdedit /set hypervisorlaunchtype off` and restart.
 ​
 ## Downloading the project
-Once you have all the prerequisites installed, you download the project. You do that by simply cloning this gitlab repository.
+Once you have all the prerequisites installed, you download the project. (You clone the assistant repository, and download the game.)
 
 ## Finalization
 If everything works as should, you should run those commands in the project directory.:
