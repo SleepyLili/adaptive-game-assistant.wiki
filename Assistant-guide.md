@@ -96,7 +96,7 @@ completing the first level objective.
 If the assistant gets stuck on a command, outputs an error or `failed` in the 
 command line, something went wrong during setup.
 
-There is a brief list of known errors and possible causes in the [[Troubleshooting]] doc, along
+There is a brief list of known errors and possible causes in the [[troubleshooting]] doc, along
 with solutions.
 
 ## Moving on to next level
