@@ -12,7 +12,7 @@ Finally, most problems are best solved by "turning it on and off again". If some
 
 # Known Errors
 ## Vagrant can't verify certificates
-For some of you, Vagrant isn't able to verify the used boxes (virtual machines) necessary for the game.
+For some people, Vagrant isn't able to verify the used boxes (virtual machines) necessary for the game.
 
 The exact error messages look something like this:
 ```
@@ -29,21 +29,22 @@ Error: schannel: next InitializeSecurityContext failed: Unknown error (0x8009201
 ### Possible solutions
 The exact causes of this error are unknown, but you can try the following:
 - Temporarily disable your antivirus.
-- Temporarily disable any running VPN connections.
+- Temporarily disable any running VPN connection
+
+This usually fixes the problem.
 ### The workaround
 If no above solutions work, you can use the following workaround.
 
-By adding the necessary boxes with `--insecure`, Vagrant will skip the certificate check. (This is generally not a good idea, but the boxes we use for this game are known and tested to be fine.)
+By adding the necessary boxes with `--insecure`, Vagrant will skip the certificate check. (This is generally not a good idea, but the boxes used for your game should be known and tested to be safe.)
 
-**To prevent further issues with box downloads, run these commands:**
+Examples of commands to run: (these may differ depending on the game)
 ```
 vagrant box add munikypo/kali-2019.4 --insecure
 vagrant box add generic/debian10 --insecure
 ```
 When downloading the debian10 box, select `virtualbox` as your provider.
 
-Running these commands should side-step the issue in the meantime. If you encounter any other problems after using this workaround, please mention that you had to use this workaround when reporting in the forum.
-## Vagrant gets stuck during setup of `br` machine
+## Vagrant gets stuck during setup of a machine (usually `br`)
 The game sometimes gets stuck during setup while setting up. **This mostly happens on Windows.** (but can happen on other operating systems too.)
 
 The exact messages usually look like this:
@@ -60,13 +61,13 @@ If the problem persists for multiple tries, there's a workaround.
 The instructions are as follows:
 
 0. Run `abort` in the assistant to start over.
-1. Run `start` in the assistant. When `br` gets stuck, Ctrl+C to exit the assistant.
+1. Run `start` in the assistant. When a machine gets stuck, Ctrl+C to exit the assistant.
 2. Kill all vagrant/ruby processes (or restart your computer)
-3. Go to the `game` folder and run `vagrant provision br` (If an error shows up, continue to step 4 anyway.)
+3. Go to the `game` folder and run `vagrant provision [name_of_stuck_nachine]` (If an error shows up, continue to step 4 anyway.)
 4. Go back to the `assistant` folder, run the assistant, and run `start` again. (DON'T `abort`)
-5. If there are no errors and you can go to the level 1 webpage, the game was started succesfully.
+5. If there are no errors and you can begin playing the game, the game was started succesfully.
 
-This workaround manually prepares the virtual machine the assistant gets stuck on, and then the assistant works as usual when restarted. It's possible that this can possibly make the game error out later, so please mention that you used this workaround when reporting problems in the forum.
+This workaround manually prepares the virtual machine the assistant gets stuck on, and then the assistant works as usual when restarted. It's possible that this can possibly make the game error out later.
 ## Vagrant (Ruby) error: "Unknown encoding name"
 On Windows, if your system locale/language is not English, you can encounter the following error:
 ```
