@@ -64,17 +64,19 @@ Once you have all the prerequisites installed, you download the project. (You cl
 
 ## Finalization
 If everything works as should, you should run those commands in the project directory.:
-1. `vagrant box add munikypo/kali-2019.4` (This is to download a custom box the game requires to run.)
-2. `pip install -r python-requirements.txt` (This installs python packages required to run the assistant.)
+- `pip install -r python-requirements.txt` (This installs python packages required to run the assistant.)
+
+Sometimes, you might also be asked to download the biggest virtual machine in advance:
+- `vagrant box add munikypo/kali-2019.4`
 ​
 
 Furthemore, running `python assistant.py` (or `./assisstant.py`) in the `assistant` directory should open up an interactive command line tool for running the game. If you type `c` or `check` into it, it should check if all tools are installed, and if they are on the correct version.
 ​
 
-If you are on windows, you should to run the assistant as administrator. 
+If you are on Windows, you should to run the assistant as administrator. 
 
 ​
-NOTE: On windows, the assistant will not find VirtualBox even if you have it. That's fine.)
+NOTE: On Windows, the assistant will not find VirtualBox even if you have it. That's fine.)
 ​
 ```
 [lili@lili-pc assistant]$ python assistant.py
