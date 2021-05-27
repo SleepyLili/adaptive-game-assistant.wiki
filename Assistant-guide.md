@@ -6,7 +6,7 @@ The game is controlled completely by running the assistant script.
 The script is located in the `assistant` subfolder, and you launch it
 by running `python assistant.py` (or `./assistant.py`) in terminal in the folder.
 
-On windows, you can use the command line or PowerShell, but make sure you're
+On Windows, you can use the command line or PowerShell, but make sure you're
 running it as an administrator! The game will error out otherwise.
 
 The assistant tells you the basic commands when you launch it,
