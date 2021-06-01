@@ -193,5 +193,5 @@ the assistant, don't panic.
 The game saves a log of the last game on every quit action.
 In the `assistant/logs` folder, you should see several files named something
 like `aborted_game1617806264.6124976`. The last modified of these should be the
-log of the game you just placed. If you forgot to save your log, you can use
+log of the game you just played. If you forgot to save your log, you can use
 this one in its place.
