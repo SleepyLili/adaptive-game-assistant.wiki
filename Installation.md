@@ -73,10 +73,10 @@ Sometimes, you might also be asked to download the biggest virtual machine in ad
 Furthemore, running `python assistant.py` (or `./assisstant.py`) in the `assistant` directory should open up an interactive command line tool for running the game. If you type `c` or `check` into it, it should check if all tools are installed, and if they are on the correct version.
 ​
 
-If you are on Windows, you should to run the assistant as administrator. 
+If you are on Windows, you should run the assistant as administrator. 
 
 ​
-NOTE: On Windows, the assistant will not find VirtualBox even if you have it. That's fine.)
+NOTE: On Windows, the assistant will not find VirtualBox even if you have it. That's fine.
 ​
 ```
 [lili@lili-pc assistant]$ python assistant.py
