@@ -53,10 +53,9 @@ You might still need to download the `python-pip` package.
 If you have a custom Python installation, double check that you have the right version, and that pip is installed.
 3. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads). (VirtualBox 6.1.X platform packages -> Windows hosts)
 4. Install [Vagrant](https://www.vagrantup.com/downloads.html).
-5. Ensure Hyper-V is disabled (Programs and Features > Turn Windows features on or off > Hyper-V)
-​
+5. Ensure Hyper-V is disabled. (Programs and Features > Turn Windows features on or off > Hyper-V.)
 
-Note: Sometimes it is not enough to disable Hyper-V in Settings. If you later get an error with a non-ASCII character use the command `bcdedit /set hypervisorlaunchtype off` and restart.
+If you're on Windows Home edition, you don't need to disable Hyper-V, because Windows Home doesn't have Hyper-V.
 ​
 ## Downloading the project
 Once you have all the prerequisites installed, you download the project. (You clone the assistant repository, and download the game.)
