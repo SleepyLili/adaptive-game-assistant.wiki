@@ -6,7 +6,7 @@ There are some rare problems that can happen when playing the game. The vast maj
 - You haven't ran out of RAM.
 - On Windows, make sure you're running your terminal/powershell window as administrator.
 
-You can hard-exit a running assistant by Ctrl+C. (Unlike typing `exit` or `abort`, this will not shut down the underlying VirtualBox and Vagrant processes.)
+You can hard-exit a running assistant by Ctrl+C, and then confirming by writing `yes`. (Unlike typing `exit` or `abort`, this will not shut down the underlying VirtualBox and Vagrant processes.)
 
 Finally, most problems are best solved by "turning it on and off again". If something goes wrong, you can turn your computer off and back on, run `abort` in the assistant, and there's a good chance that the problem won't occur the second time you try to play the game.
 
