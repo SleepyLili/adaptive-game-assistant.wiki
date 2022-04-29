@@ -4,7 +4,7 @@ This is the installation guide for testing the adaptive game. It shows how to in
 ## Requirements
 ### Hardware:
 - CPU that supports virtualization
-- 5 GB of RAM
+- 4 GB of RAM (More is preferred)
 - 40 GB of free space
 ### Programs:
 - Python (>= 3.7)
@@ -16,8 +16,7 @@ This is the installation guide for testing the adaptive game. It shows how to in
 - Vagrant (>= 2.2.5)
 `vagrant --version`
 ​
-## Preparing your computer for virtual environments
-### Enabling virtualization in BIOS
+## Enabling virtualization in BIOS
 The first step you need to do, no matter your operating system, is to have virtualization enabled in BIOS. The exact steps differ depending on your computer hardware. Here are a few guides that cover how to do it in detail:
 - [How to Enable Intel VT-X & AMD Virtualization on PC](https://www.tactig.com/enable-intel-vt-x-amd-virtualization-pc-vmware-virtualbox/) - Steps taken in **Enable Intel VT-X Virtualization on PC**.
 - [Enabling Intel VT and AMD-V virtualization hardware extensions in BIOS](https://docs.fedoraproject.org/en-US/Fedora/13/html/Virtualization_Guide/sect-Virtualization-Troubleshooting-Enabling_Intel_VT_and_AMD_V_virtualization_hardware_extensions_in_BIOS.html) - Steps 1-5.
@@ -31,7 +30,7 @@ Then, in BIOS, you look for virtualization options, which should be somewhere in
 
 ​
 Changing this setting should not affect performance or anything too much -- it just allows your computer to simulate virtual machines like the ones used in the adaptive game. When you are done with playing the game, you can turn the setting off if you wish.
-​
+​## Installation
 ### Debian based Linux
 Debian distributions should come with the latest version of Python by default.
 
@@ -66,7 +65,7 @@ Once you have all the prerequisites installed, you download the project. (You cl
 If everything works as should, you should run those commands in the project directory.:
 - `pip install -r python-requirements.txt` (This installs python packages required to run the assistant.)
 
-Sometimes, you might also be asked to download the biggest virtual machine in advance:
+Sometimes, you might also be asked to download the biggest virtual machine in advance for example:
 - `vagrant box add munikypo/kali-2019.4`
 ​
 
@@ -93,7 +92,7 @@ checking Virtualbox version:
 OK, VirtualBox version higher than 5 detected.
 
 ```
-You can write `exit` to exit the assistant afterwards.
+You can type `exit` to exit the assistant afterwards.
 
 If you installed all of the tools, and the assistant is working fine, then you are done with the installation.
 ​
